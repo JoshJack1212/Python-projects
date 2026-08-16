@@ -1,0 +1,283 @@
+# ============================================================
+#                    ASSESSMENT QUESTIONS
+# ============================================================
+#
+# IMPORTANT:
+# - Do NOT change the def question... lines.
+# - Replace only the word pass with your own code.
+# - Keep your code indented.
+# - SAVE before running the tests.
+#
+# ============================================================
+
+
+# ============================================================
+# QUESTION 1 - PRINT
+# ============================================================
+#
+# Display the following message:
+#
+#     Welcome to Python
+#
+# Your output must match exactly.
+#
+# ============================================================
+
+def question1():
+    pass
+
+
+# ============================================================
+# QUESTION 2 - INPUT AND PRINT
+# ============================================================
+#
+# Ask the user to enter their name.
+#
+# Display:
+#
+#     Hello <name>
+#
+# Example:
+#
+#     Enter your name: Thabo
+#     Hello Thabo
+#
+# ============================================================
+
+def question2():
+    pass
+
+
+# ============================================================
+# QUESTION 3 - ADDITION
+# ============================================================
+#
+# Ask the user to enter TWO whole numbers.
+#
+# Add the two numbers together.
+#
+# Display the answer.
+#
+# Example:
+#
+#     First number: 12
+#     Second number: 8
+#
+#     20
+#
+# Remember:
+# input() gives you text.
+# You may need to convert the input to a number.
+#
+# ============================================================
+
+def question3():
+    pass
+
+
+# ============================================================
+# QUESTION 4 - CALCULATING CHANGE
+# ============================================================
+#
+# A customer buys an item from a shop.
+#
+# Ask the user to enter:
+#
+#     1. The price of the item
+#     2. The amount of money paid
+#
+# Calculate and display the customer's change.
+#
+# Example:
+#
+#     Item price: 37.50
+#     Amount paid: 50
+#
+#     12.5
+#
+# Your program must also work with decimal numbers.
+#
+# ============================================================
+
+def question4():
+    pass
+
+
+# ============================================================
+# QUESTION 5 - SHARING SWEETS
+# ============================================================
+#
+# A teacher wants to share sweets equally between learners.
+#
+# Ask the user to enter:
+#
+#     1. The total number of sweets
+#     2. The number of learners
+#
+# Display:
+#
+#     1. How many sweets EACH learner receives
+#     2. How many sweets are LEFT OVER
+#
+#
+# Example:
+#
+#     Number of sweets: 137
+#     Number of learners: 12
+#
+#     11
+#     5
+#
+#
+# Think carefully about which operators could help you find:
+#
+#     - a whole-number answer
+#     - a remainder
+#
+# ============================================================
+
+def question5():
+    pass
+
+
+# ============================================================
+# QUESTION 6 - AREA OF A SQUARE
+# ============================================================
+#
+# Ask the user to enter the length of ONE side of a square.
+#
+# Calculate and display the AREA of the square.
+#
+# Formula:
+#
+#     area = side squared
+#
+# Example:
+#
+#     Side length: 6
+#
+#     36
+#
+# IMPORTANT:
+#
+# You MUST use the ** operator in this question.
+#
+# ============================================================
+
+def question6():
+    pass
+
+
+# ============================================================
+# QUESTION 7 - MULTIPLICATION TABLE
+# ============================================================
+#
+# Ask the user to enter a whole number.
+#
+# Use a FOR LOOP to display the multiplication table
+# for that number from 1 to 10.
+#
+#
+# Example:
+#
+# If the user enters:
+#
+#     7
+#
+# Your program should calculate:
+#
+#     7 x 1 = 7
+#     7 x 2 = 14
+#     7 x 3 = 21
+#     7 x 4 = 28
+#     7 x 5 = 35
+#     7 x 6 = 42
+#     7 x 7 = 49
+#     7 x 8 = 56
+#     7 x 9 = 63
+#     7 x 10 = 70
+#
+#
+# IMPORTANT:
+#
+# You MUST use a FOR LOOP.
+#
+# Do NOT write ten separate print() statements.
+#
+# Your program must work with numbers other than 7.
+#
+# ============================================================
+
+def question7():
+    pass
+
+
+# ============================================================
+# QUESTION 8 - PASSWORD
+# ============================================================
+#
+# The correct password is:
+#
+#     python123
+#
+# Ask the user to enter a password.
+#
+# If the password is incorrect, keep asking the user
+# to enter the password again.
+#
+# The program must stop asking when the user enters:
+#
+#     python123
+#
+# When the correct password is entered, display:
+#
+#     Access granted
+#
+#
+# Example:
+#
+#     Enter password: hello
+#     Enter password: 1234
+#     Enter password: python123
+#     Access granted
+#
+#
+# IMPORTANT:
+#
+# You MUST use a WHILE LOOP.
+#
+# Think about why a WHILE loop makes sense here.
+#
+# We do not know how many attempts the user will need.
+#
+# ============================================================
+
+def question8():
+    pass
+
+
+# ============================================================
+#                      END OF ASSESSMENT
+# ============================================================
+#
+# BEFORE YOU SUBMIT:
+#
+# [ ] Check that every question is completed.
+#
+# [ ] Make sure you did not change any def question... line.
+#
+# [ ] Check your indentation.
+#
+# [ ] Press Ctrl + S.
+#
+# [ ] Run:
+#
+#     python -m unittest test_student.py -v
+#
+# [ ] Look for FAIL or ERROR.
+#
+# [ ] Fix any mistakes that you can find.
+#
+# [ ] SAVE again.
+#
+# ============================================================
